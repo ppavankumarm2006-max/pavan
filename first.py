@@ -1,2 +1,2 @@
 print("hai")
-print("haigggg")
+print("hggg")
